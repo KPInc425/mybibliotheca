@@ -17,7 +17,7 @@
     "@capacitor/android": "^7.4.0",
     "@capacitor/app": "^7.0.1",
     "@capacitor/camera": "^7.0.1",
-    "@capacitor/cli": "^7.4.0",
+    "@capacitor/cli": "^9.2.1",
     "@capacitor/core": "^7.4.0",
     "@capacitor/preferences": "^7.0.1",
     "@zxing/browser": "^0.1.5",
@@ -34,6 +34,6 @@
   "author": "IL Gaming",
   "license": "MIT",
   "devDependencies": {
-    "@capacitor/assets": "^3.0.5"
+    "@capacitor/assets": "^4.0.0"
   }
 }
